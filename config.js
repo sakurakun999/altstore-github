@@ -1,13 +1,49 @@
 var convict = require('convict');
 
 convict.addFormat({
+  name: 'nullable-string',
+  validate: function(val) {
+    if (val !== null && typeof val !== 'string') {
+      throw new Error('must be of type String or null');
+    }
+  }
+});
+
+convict.addFormat({
+  name: 'nullable-boolean',
+  validate: function(val) {
+    if (val !== null && typeof val !== 'boolean') {
+      throw new Error('must be of type Boolean or null');
+    }
+  }
+});
+
+convict.addFormat({
+  name: 'nullable-object',
+  validate: function(val) {
+    if (val !== null && (typeof val !== 'object' || Array.isArray(val))) {
+      throw new Error('must be of type Object or null');
+    }
+  }
+});
+
+convict.addFormat({
+  name: 'nullable-array',
+  validate: function(val) {
+    if (val !== null && !Array.isArray(val)) {
+      throw new Error('must be of type Array or null');
+    }
+  }
+});
+
+convict.addFormat({
   name: 'source-array',
   validate: function(sources, schema) {
     if (!Array.isArray(sources)) {
       throw new Error('must be of type Array');
     }
 
-    for (source of sources) {
+    for (const source of sources) {
       convict(schema.children).load(source).validate();
     }
   }
@@ -58,8 +94,26 @@ var config = convict({
       },
       filename: {
         doc: "Filename",
-        format: String,
+        format: "nullable-string",
+        nullable: true,
         default: null
+      },
+      filenamePattern: {
+        doc: "Regex pattern to match release asset filename",
+        format: "nullable-string",
+        nullable: true,
+        default: null
+      },
+      versionRegex: {
+        doc: "Regex to extract AltStore version from matched asset filename",
+        format: "nullable-string",
+        nullable: true,
+        default: null
+      },
+      prependReleaseName: {
+        doc: "Prepend GitHub release name to version localizedDescription",
+        format: Boolean,
+        default: false
       },
       githubOwner: {
         doc: "App github owner",
@@ -88,7 +142,7 @@ var config = convict({
       },
       subtitle: {
         doc: "App subtitle",
-        format: String,
+        format: "nullable-string",
         nullable: true,
         default: null
       },
@@ -104,25 +158,25 @@ var config = convict({
       },
       tintColor: {
         doc: "App color",
-        format: String,
+        format: "nullable-string",
         nullable: true,
         default: null
       },
       minOSVersion: {
         doc: "App minimum iOS version support",
-        format: String,
+        format: "nullable-string",
         nullable: true,
         default: null
       },
       appPermissions: {
         doc: "App permissions",
-        format: Object,
+        format: "nullable-object",
         nullable: true,
         default: null
       },
       screenshotURLs: {
         doc: "App screenshots",
-        format: Array,
+        format: "nullable-array",
         nullable: true,
         default: null
       }
@@ -150,37 +204,37 @@ var config = convict({
       },
       tintColor: {
         doc: "News tint color",
-        format: String,
+        format: "nullable-string",
         nullable: true,
         default: null
       },
       imageURL: {
         doc: "News image URL",
-        format: String,
+        format: "nullable-string",
         nullable: true,
         default: null
       },
       appID: {
         doc: "News associated bundle id",
-        format: String,
+        format: "nullable-string",
         nullable: true,
         default: null
       },
       date: {
         doc: "News date in YYYY-MM-DD format",
-        format: String, //TODO: check date format
+        format: "nullable-string", //TODO: check date format
         nullable: true,
         default: null
       },
       notify: {
         doc: "Notify user of this news item",
-        format: Boolean,
+        format: "nullable-boolean",
         nullable: true,
         default: false
       },
       url: {
         doc: "Link to open when tapped",
-        format: String,
+        format: "nullable-string",
         nullable: true,
         default: null
       }
