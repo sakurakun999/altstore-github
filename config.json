@@ -1,0 +1,36 @@
+{
+  "repo": {
+    "name": "YTKACE AltStore Source",
+    "identifier": "com.sakurakun999.altstore.ytkace",
+    "subtitle": "YTKACE releases from GitHub",
+    "description": "AltStore / SideStore source for YTKACE (open-source YouTube enhancement for iOS) built automatically from itzzace/ytkace GitHub releases.",
+    "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/SafariExtension/Resources/images/icon-512.png",
+    "website": "https://github.com/itzzace/ytkace",
+    "sourceURL": "https://raw.githubusercontent.com/sakurakun999/altstore-github/master/repo.json",
+    "tintColor": "bf0013"
+  },
+  "apps": [
+    {
+      "name": "YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "filenamePattern": "^YTKACE_.+_YouTube_(\\d+(?:\\.\\d+)*)\\.ipa$",
+      "versionRegex": "_YouTube_(\\d+(?:\\.\\d+)*)\\.ipa$",
+      "prependReleaseName": true,
+      "githubOwner": "itzzace",
+      "githubRepository": "ytkace",
+      "skipPrerelease": true,
+      "developerName": "itzzace",
+      "subtitle": "Open-source YouTube enhancement for iOS.",
+      "localizedDescription": "An open-source YouTube enhancement for iOS featuring ad blocking, video/audio/playlist downloads, background playback, PiP, SponsorBlock, Return YouTube Dislike, OLED black mode, Liquid Glass UI, and customizable tabs and gestures.\n\nRequires iOS 17.0 or newer.",
+      "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/SafariExtension/Resources/images/icon-512.png",
+      "tintColor": "bf0013",
+      "minOSVersion": "17.0",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/settings.png",
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/video-download-menu.png",
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/audio-player.png",
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/glass-menu.png"
+      ]
+    }
+  ]
+}

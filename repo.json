@@ -1,0 +1,38 @@
+{
+  "name": "YTKACE AltStore Source",
+  "identifier": "com.sakurakun999.altstore.ytkace",
+  "subtitle": "YTKACE releases from GitHub",
+  "description": "AltStore / SideStore source for YTKACE (open-source YouTube enhancement for iOS) built automatically from itzzace/ytkace GitHub releases.",
+  "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/SafariExtension/Resources/images/icon-512.png",
+  "website": "https://github.com/itzzace/ytkace",
+  "sourceURL": "https://raw.githubusercontent.com/sakurakun999/altstore-github/master/repo.json",
+  "tintColor": "bf0013",
+  "apps": [
+    {
+      "name": "YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace",
+      "localizedDescription": "An open-source YouTube enhancement for iOS featuring ad blocking, video/audio/playlist downloads, background playback, PiP, SponsorBlock, Return YouTube Dislike, OLED black mode, Liquid Glass UI, and customizable tabs and gestures.\n\nRequires iOS 17.0 or newer.",
+      "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/SafariExtension/Resources/images/icon-512.png",
+      "versions": [
+        {
+          "version": "21.51.1",
+          "date": "2026-12-27T21:40:24Z",
+          "localizedDescription": "YTKACE v1.3.2\n\nWhat's new:\n• Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n• Audio Quality for downloads: Ask, Best, Medium or Low\n• Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n• Top Bar Buttons glass: Off, Grouped or Individual\n• Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n• Private Lookups for SponsorBlock\n• Remove Membership Card under videos\n• Hide Download in Fullscreen for Shorts\n• Choose what goes in the action bar's ⋯ menu and rename its buttons\n• Playlist downloads retry pages and videos that fail\n\nFixed:\n• Videos stopping with an error on TV Streams\n• Loop turning itself off when a new video opens\n• Lock screen player and Dynamic Island not opening the app when sideloaded\n• Shorts auto-scroll skipping Shorts\n• YouTube's top player buttons not working next to YTKACE's\n• Glass tab bar showing too big and too high\n• Tab bar staying dark after leaving a Short\n• DeArrow titles showing in the wrong place\n• Gray rows in Watch Later with OLED\n• Community posts with vertical videos removed by Remove Shorts\n• Default speed not always applied\n• Captions turning on when a video opens with Always Off\n• Doubled PiP captions and the Audio Track list on iPad\n• Captions, dubs and SponsorBlock in YTKACE's own PiP player\n• Save opening the wrong menu, and the action bar order on iPad\n• Account rows in Glass Menus, glass sheets in landscape, and settings buttons cut off at the top\n• Right-to-left fixes in the player, menus and button editor\n• iPhone Duo: Subscriptions dropping to one column after rotating\n• Missing translations in the backup menu, Ambient Mode and AirPlay captions\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n• `YTKACE_1.3.2_YouTube_21.51.1.ipa` for iOS 17 and newer\n• `YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa` for iOS 16\n",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "size": 147025223,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "Open-source YouTube enhancement for iOS.",
+      "tintColor": "bf0013",
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/settings.png",
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/video-download-menu.png",
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/audio-player.png",
+        "https://raw.githubusercontent.com/itzzace/ytkace/main/screenshots/framed/glass-menu.png"
+      ]
+    }
+  ],
+  "news": []
+}
